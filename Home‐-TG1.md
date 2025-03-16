@@ -35,7 +35,8 @@
 
 ### Casos de Uso de Negócio por Ator:
 
-### Corretores de Imóveis;
+- Corretores de Imóveis:
+
 1. Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
 
 2. Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
