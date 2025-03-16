@@ -90,7 +90,6 @@
 ### 5️⃣ Integrar anúncios
 
 - O corretor seleciona um imóvel e escolhe as plataformas onde deseja publicá-lo. O sistema conecta-se às plataformas de anúncios e publica automaticamente o imóvel, atualizando status e informações conforme necessário.
-### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa:
 
 ### 📌 Clientes
 
@@ -121,47 +120,47 @@ O administrador acessa relatórios e estatísticas de conversão de leads e vend
 O administrador edita informações, remove ou altera o status dos imóveis cadastrados. O sistema atualiza os dados do imóvel e reflete as alterações em todas as plataformas integradas.
 
 
-🚀 Caso de Uso Crítico
+## 🚀 Caso de Uso Crítico
 
-📝 Nome: Cadastrar Imóvel
+### 📝 Nome: Cadastrar Imóvel
 
-Ator Principal: Corretor de Imóveis
+### Ator Principal: Corretor de Imóveis
 
-Descrição: O corretor registra um novo imóvel no sistema, preenchendo informações como localização, valor, descrição, fotos e condições de venda/aluguel.
+- Descrição: O corretor registra um novo imóvel no sistema, preenchendo informações como localização, valor, descrição, fotos e condições de venda/aluguel.
 
-🔄 Fluxo Principal
+### 🔄 Fluxo Principal
 
-O corretor acessa o sistema e seleciona a opção Cadastrar Imóvel.
+1. O corretor acessa o sistema e seleciona a opção Cadastrar Imóvel.
 
-O sistema exibe a tela de cadastro com campos obrigatórios e opcionais, além da opção de upload de imagens.
+2. O sistema exibe a tela de cadastro com campos obrigatórios e opcionais, além da opção de upload de imagens.
 
-O sistema apresenta um formulário para preenchimento das informações do imóvel.
+3. O sistema apresenta um formulário para preenchimento das informações do imóvel.
 
-O corretor insere os dados obrigatórios (endereço, valor, tipo do imóvel, descrição).
+4. O corretor insere os dados obrigatórios (endereço, valor, tipo do imóvel, descrição).
 
-O sistema valida se os campos obrigatórios foram preenchidos corretamente. Se houver erros, exibe mensagens indicando os campos que precisam ser corrigidos.
+5. O sistema valida se os campos obrigatórios foram preenchidos corretamente. Se houver erros, exibe mensagens indicando os campos que precisam ser corrigidos.
 
-O corretor faz o upload das imagens do imóvel.
+6. O corretor faz o upload das imagens do imóvel.
 
-O sistema verifica a compatibilidade dos arquivos (formato e tamanho), armazena as imagens e exibe miniaturas para visualização.
+7. O sistema verifica a compatibilidade dos arquivos (formato e tamanho), armazena as imagens e exibe miniaturas para visualização.
 
-O sistema realiza validações finais e salva o cadastro do imóvel.
+8. O sistema realiza validações finais e salva o cadastro do imóvel.
 
-O imóvel fica disponível para consulta e publicação em plataformas integradas.
+9. O imóvel fica disponível para consulta e publicação em plataformas integradas.
 
-🔄 Fluxos Alternativos
+### 🔄 Fluxos Alternativos
 
-Erro no preenchimento: Se o corretor deixar campos obrigatórios em branco, o sistema exibe mensagens de erro.
+- Erro no preenchimento: Se o corretor deixar campos obrigatórios em branco, o sistema exibe mensagens de erro.
 
-Falha no upload de imagens: Se houver erro no envio das fotos, o sistema permite tentar novamente.
+- Falha no upload de imagens: Se houver erro no envio das fotos, o sistema permite tentar novamente.
 
-✅ Pré-condições
+### ✅ Pré-condições
 
-O corretor precisa estar autenticado no sistema.
+- O corretor precisa estar autenticado no sistema.
 
-🎯 Pós-condições
+### 🎯 Pós-condições
 
-O imóvel estará disponível no sistema para gestão e divulgação.
+- O imóvel estará disponível no sistema para gestão e divulgação.
 
 
 ## Diagrama de caso de uso UML
