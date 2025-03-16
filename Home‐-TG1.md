@@ -67,7 +67,7 @@
 
 Corretor de Imóveis: 
 
-1. Cadastrar imóvel: 
+-- Cadastrar imóvel: 
 
 - O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
 
