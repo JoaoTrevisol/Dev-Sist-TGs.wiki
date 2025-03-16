@@ -33,41 +33,43 @@
 
 ## Modelo de casos de uso:
 
-### Casos de Uso de Negócio por Ator:
+📌 Sistema de Gestão Imobiliária
 
-- Corretores de Imóveis:
+📂 Casos de Uso de Negócio por Ator
 
-1. Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
+🏠 Corretores de Imóveis
 
-2. Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
+Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
 
-3. Agendar visitas – Marcar e gerenciar visitas aos imóveis, com notificações automáticas.
+Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
 
-4. Automação de propostas – Criar, enviar e acompanhar propostas para clientes e imobiliárias.
+Agendar visitas – Marcar e gerenciar visitas aos imóveis, com notificações automáticas.
 
-5. Integrar anúncios – Publicar imóveis automaticamente em plataformas de terceiros.
+Automação de propostas – Criar, enviar e acompanhar propostas para clientes e imobiliárias.
 
-- Administradores de Imobiliárias: 
+Integrar anúncios – Publicar imóveis automaticamente em plataformas de terceiros.
 
-1. Gerenciar corretores – Controlar o acesso e as atividades dos corretores cadastrados.
+🏢 Administradores de Imobiliárias
 
-2. Monitorar desempenho – Visualizar métricas e relatórios sobre conversão de leads e vendas.
+Gerenciar corretores – Controlar o acesso e as atividades dos corretores cadastrados.
 
-3. Gerenciar imóveis – Atualizar status e preços dos imóveis no sistema.
+Monitorar desempenho – Visualizar métricas e relatórios sobre conversão de leads e vendas.
 
-- Clientes:
+Gerenciar imóveis – Atualizar status e preços dos imóveis no sistema.
 
-1. Buscar imóveis – Filtrar e visualizar imóveis disponíveis conforme preferências.
+🏡 Clientes
 
-2. Solicitar visita – Agendar visitas diretamente pelo sistema.
+Buscar imóveis – Filtrar e visualizar imóveis disponíveis conforme preferências.
 
-3. Enviar propostas – Formalizar propostas de compra ou locação.
+Solicitar visita – Agendar visitas diretamente pelo sistema.
+
+Enviar propostas – Formalizar propostas de compra ou locação.
 
 ### Descrever os casos de uso de forma resumida:
 
 Corretor de Imóveis: 
 
--- Cadastrar imóvel: 
+Cadastrar imóvel: 
 
 - O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
 
