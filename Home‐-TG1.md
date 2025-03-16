@@ -37,10 +37,15 @@
 
 ### Corretores de Imóveis;
 1.Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
+
 2.Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
+
 3.Agendar visitas – Marcar e gerenciar visitas aos imóveis, com notificações automáticas.
+
 4.Automação de propostas – Criar, enviar e acompanhar propostas para clientes e imobiliárias.
+
 5.Integrar anúncios – Publicar imóveis automaticamente em plataformas de terceiros.
+
 ### Descrever os casos de uso de forma resumida:
 
 ### Corretor:
