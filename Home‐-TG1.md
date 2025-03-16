@@ -1,17 +1,17 @@
 # TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso:
 
-## Cenário de negócio / Concepção:
+## 💼 Cenário de negócio / Concepção:
 
-### 1. Problema ou oportunidade percebida: 
+###  1️⃣ Problema ou oportunidade percebida: 
 - O mercado imobiliário enfrenta desafios com a falta de transparência nas informações, dificuldade na gestão de clientes e processos demorados de negociação. Há uma oportunidade de otimizar a intermediação entre corretores, clientes e imobiliárias por meio de um sistema integrado.****
 
-### 2. Razão ou justificativa para esta demanda: 
+### 2️⃣ Razão ou justificativa para esta demanda: 
 - A digitalização do setor imobiliário tem sido crescente, mas ainda há ineficiências. Um sistema que centralize informações de imóveis, facilite comunicação e automatize processos pode aumentar a produtividade dos corretores e a satisfação dos clientes.
 
-### 3. Descrição sucinta do produto de software: 
+### 3️⃣ Descrição sucinta do produto de software: 
 - O software será um sistema web e mobile para gestão de clientes e imóveis, com funcionalidades como cadastro de imóveis, gerenciamento de leads, agendamento de visitas, automação de propostas e integração com plataformas de anúncio.
 
-### 4. Clientes, usuários e envolvidos:
+### 4️⃣ Clientes, usuários e envolvidos:
 
 - Clientes: Corretores autônomos, imobiliárias e clientes finais interessados em comprar, vender ou alugar imóveis.
 
@@ -19,7 +19,7 @@
 
 - Envolvidos/Impactados: Desenvolvedores, investidores, plataformas de anúncio de imóveis e órgãos reguladores do setor.
 
-### 5. Principais critérios de qualidade:
+### 5️⃣ Principais critérios de qualidade:
 
 - Usabilidade: Interface intuitiva e responsiva.
 
@@ -111,13 +111,13 @@
 
 - O administrador adiciona, remove ou edita perfis de corretores dentro do sistema. O sistema atualiza as permissões de acesso e mantém um registro das alterações feitas.
 
-- 2️⃣ Monitorar desempenho
+### 2️⃣ Monitorar desempenho
 
-O administrador acessa relatórios e estatísticas de conversão de leads e vendas. O sistema exibe gráficos e métricas sobre o desempenho dos corretores, imóveis mais visualizados e tempo médio de fechamento de negócios.
+- O administrador acessa relatórios e estatísticas de conversão de leads e vendas. O sistema exibe gráficos e métricas sobre o desempenho dos corretores, imóveis mais visualizados e tempo médio de fechamento de negócios.
 
-- 3️⃣ Gerenciar imóveis
+### 3️⃣ Gerenciar imóveis
 
-O administrador edita informações, remove ou altera o status dos imóveis cadastrados. O sistema atualiza os dados do imóvel e reflete as alterações em todas as plataformas integradas.
+- O administrador edita informações, remove ou altera o status dos imóveis cadastrados. O sistema atualiza os dados do imóvel e reflete as alterações em todas as plataformas integradas.
 
 
 ## 🚀 Caso de Uso Crítico
@@ -130,23 +130,23 @@ O administrador edita informações, remove ou altera o status dos imóveis cada
 
 ### 🔄 Fluxo Principal
 
-1. O corretor acessa o sistema e seleciona a opção Cadastrar Imóvel.
+1.  O corretor acessa o sistema e seleciona a opção Cadastrar Imóvel.
 
-2. O sistema exibe a tela de cadastro com campos obrigatórios e opcionais, além da opção de upload de imagens.
+2.  O sistema exibe a tela de cadastro com campos obrigatórios e opcionais, além da opção de upload de imagens.
 
-3. O sistema apresenta um formulário para preenchimento das informações do imóvel.
+3.  O sistema apresenta um formulário para preenchimento das informações do imóvel.
 
-4. O corretor insere os dados obrigatórios (endereço, valor, tipo do imóvel, descrição).
+4.  O corretor insere os dados obrigatórios (endereço, valor, tipo do imóvel, descrição).
 
-5. O sistema valida se os campos obrigatórios foram preenchidos corretamente. Se houver erros, exibe mensagens indicando os campos que precisam ser corrigidos.
+5.  O sistema valida se os campos obrigatórios foram preenchidos corretamente. Se houver erros, exibe mensagens indicando os campos que precisam ser corrigidos.
 
-6. O corretor faz o upload das imagens do imóvel.
+6.  O corretor faz o upload das imagens do imóvel.
 
-7. O sistema verifica a compatibilidade dos arquivos (formato e tamanho), armazena as imagens e exibe miniaturas para visualização.
+7.  O sistema verifica a compatibilidade dos arquivos (formato e tamanho), armazena as imagens e exibe miniaturas para visualização.
 
-8. O sistema realiza validações finais e salva o cadastro do imóvel.
+8.  O sistema realiza validações finais e salva o cadastro do imóvel.
 
-9. O imóvel fica disponível para consulta e publicação em plataformas integradas.
+9.  O imóvel fica disponível para consulta e publicação em plataformas integradas.
 
 ### 🔄 Fluxos Alternativos
 
@@ -165,7 +165,11 @@ O administrador edita informações, remove ou altera o status dos imóveis cada
 
 ## Diagrama de caso de uso UML
 
-![image](https://github.com/user-attachments/assets/b7f863a1-565c-416a-b2ac-6dc9ed616ccd)
+![image](https://github.com/user-attachments/assets/2f4ee774-f426-427e-93f2-7bb338758220)
+
+Link do Lucidchart onde desenvolvemos o diagrama:
+
+(https://lucid.app/lucidchart/8cdbbcb0-089a-4b79-96b0-db70bf2db58b/edit?viewport_loc=-179%2C-7%2C2651%2C1343%2C0_0&invitationId=inv_691b1295-a36e-4612-8513-922368fb6952)
 
 
 
