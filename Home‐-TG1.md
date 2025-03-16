@@ -39,7 +39,7 @@
 
 ### 🏠 Corretores de Imóveis
 
-### Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
+- Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
 
 Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
 
