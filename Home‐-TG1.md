@@ -41,82 +41,82 @@
 
 - Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
 
-Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
+- Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
 
-Agendar visitas – Marcar e gerenciar visitas aos imóveis, com notificações automáticas.
+- Agendar visitas – Marcar e gerenciar visitas aos imóveis, com notificações automáticas.
 
-Automação de propostas – Criar, enviar e acompanhar propostas para clientes e imobiliárias.
+- Automação de propostas – Criar, enviar e acompanhar propostas para clientes e imobiliárias.
 
-Integrar anúncios – Publicar imóveis automaticamente em plataformas de terceiros.
+- Integrar anúncios – Publicar imóveis automaticamente em plataformas de terceiros.
 
-🏢 Administradores de Imobiliárias
+### 🏢 Administradores de Imobiliárias
 
-Gerenciar corretores – Controlar o acesso e as atividades dos corretores cadastrados.
+- Gerenciar corretores – Controlar o acesso e as atividades dos corretores cadastrados.
 
-Monitorar desempenho – Visualizar métricas e relatórios sobre conversão de leads e vendas.
+- Monitorar desempenho – Visualizar métricas e relatórios sobre conversão de leads e vendas.
 
-Gerenciar imóveis – Atualizar status e preços dos imóveis no sistema.
+- Gerenciar imóveis – Atualizar status e preços dos imóveis no sistema.
 
-🏡 Clientes
+### 🏡 Clientes
 
-Buscar imóveis – Filtrar e visualizar imóveis disponíveis conforme preferências.
+- Buscar imóveis – Filtrar e visualizar imóveis disponíveis conforme preferências.
 
-Solicitar visita – Agendar visitas diretamente pelo sistema.
+- Solicitar visita – Agendar visitas diretamente pelo sistema.
 
-Enviar propostas – Formalizar propostas de compra ou locação.
+- Enviar propostas – Formalizar propostas de compra ou locação.
 
 
 
-🔍 Descrição dos Casos de Uso
+## 🔍 Descrição dos Casos de Uso
 
-📌 Corretores de Imóveis
+### 📌 Corretores de Imóveis
 
-1️⃣ Cadastrar imóvel
+### 1️⃣ Cadastrar imóvel
 
-O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
+- O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
 
-2️⃣ Gerenciar leads
+### 2️⃣ Gerenciar leads
 
-O corretor visualiza e organiza os contatos de clientes interessados em imóveis. O sistema exibe uma lista de leads, permite adicionar observações e classificar os interessados por nível de interesse.
+- O corretor visualiza e organiza os contatos de clientes interessados em imóveis. O sistema exibe uma lista de leads, permite adicionar observações e classificar os interessados por nível de interesse.
 
-3️⃣ Agendar visitas
+### 3️⃣ Agendar visitas
 
-O corretor agenda uma visita para um cliente interessado em um imóvel. O sistema confirma a disponibilidade do horário, agenda a visita e envia notificações automáticas para o corretor e o cliente.
+- O corretor agenda uma visita para um cliente interessado em um imóvel. O sistema confirma a disponibilidade do horário, agenda a visita e envia notificações automáticas para o corretor e o cliente.
 
-4️⃣ Automação de propostas
+### 4️⃣ Automação de propostas
 
-O corretor cria uma proposta de compra ou locação e envia ao cliente. O sistema gera um documento digital, registra a proposta e permite ao cliente visualizar e aceitar/rejeitar a oferta.
+- O corretor cria uma proposta de compra ou locação e envia ao cliente. O sistema gera um documento digital, registra a proposta e permite ao cliente visualizar e aceitar/rejeitar a oferta.
 
-5️⃣ Integrar anúncios
+### 5️⃣ Integrar anúncios
 
-O corretor seleciona um imóvel e escolhe as plataformas onde deseja publicá-lo. O sistema conecta-se às plataformas de anúncios e publica automaticamente o imóvel, atualizando status e informações conforme necessário.
+- O corretor seleciona um imóvel e escolhe as plataformas onde deseja publicá-lo. O sistema conecta-se às plataformas de anúncios e publica automaticamente o imóvel, atualizando status e informações conforme necessário.
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa:
 
-📌 Clientes
+### 📌 Clientes
 
-1️⃣ Buscar imóveis
+### 1️⃣ Buscar imóveis
 
-O cliente pesquisa imóveis aplicando filtros como: localização, preço e tipo de imóvel. O sistema exibe uma lista de imóveis compatíveis com os critérios de busca e permite visualizar detalhes e fotos.
+- O cliente pesquisa imóveis aplicando filtros como: localização, preço e tipo de imóvel. O sistema exibe uma lista de imóveis compatíveis com os critérios de busca e permite visualizar detalhes e fotos.
 
-2️⃣ Solicitar visita
+### 2️⃣ Solicitar visita
 
-O cliente escolhe um imóvel e agenda uma visita pelo sistema. O sistema verifica a disponibilidade, agenda a visita e envia confirmações ao cliente e ao corretor.
+- O cliente escolhe um imóvel e agenda uma visita pelo sistema. O sistema verifica a disponibilidade, agenda a visita e envia confirmações ao cliente e ao corretor.
 
-3️⃣ Enviar propostas
+### 3️⃣ Enviar propostas
 
-O cliente faz uma oferta de compra ou locação para um imóvel desejado. O sistema registra a proposta e notifica o corretor responsável, permitindo negociações e alterações.
+- O cliente faz uma oferta de compra ou locação para um imóvel desejado. O sistema registra a proposta e notifica o corretor responsável, permitindo negociações e alterações.
 
-📌 Administradores de Imobiliárias
+### 📌 Administradores de Imobiliárias
 
-1️⃣ Gerenciar corretores
+### 1️⃣ Gerenciar corretores
 
-O administrador adiciona, remove ou edita perfis de corretores dentro do sistema. O sistema atualiza as permissões de acesso e mantém um registro das alterações feitas.
+- O administrador adiciona, remove ou edita perfis de corretores dentro do sistema. O sistema atualiza as permissões de acesso e mantém um registro das alterações feitas.
 
-2️⃣ Monitorar desempenho
+- 2️⃣ Monitorar desempenho
 
 O administrador acessa relatórios e estatísticas de conversão de leads e vendas. O sistema exibe gráficos e métricas sobre o desempenho dos corretores, imóveis mais visualizados e tempo médio de fechamento de negócios.
 
-3️⃣ Gerenciar imóveis
+- 3️⃣ Gerenciar imóveis
 
 O administrador edita informações, remove ou altera o status dos imóveis cadastrados. O sistema atualiza os dados do imóvel e reflete as alterações em todas as plataformas integradas.
 
