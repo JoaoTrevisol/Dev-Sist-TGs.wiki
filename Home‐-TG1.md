@@ -47,37 +47,46 @@
 
 5. Integrar anúncios – Publicar imóveis automaticamente em plataformas de terceiros.
 
+- Administradores de Imobiliárias: 
+
+1. Gerenciar corretores – Controlar o acesso e as atividades dos corretores cadastrados.
+
+2. Monitorar desempenho – Visualizar métricas e relatórios sobre conversão de leads e vendas.
+
+3. Gerenciar imóveis – Atualizar status e preços dos imóveis no sistema.
+
+- Clientes:
+
+1. Buscar imóveis – Filtrar e visualizar imóveis disponíveis conforme preferências.
+
+2. Solicitar visita – Agendar visitas diretamente pelo sistema.
+
+3. Enviar propostas – Formalizar propostas de compra ou locação.
+
 ### Descrever os casos de uso de forma resumida:
 
-### Corretor:
+Corretor de Imóveis: 
 
-- Cadastrar imóveis
+1. Cadastrar imóvel: 
 
-- Gerenciar leads
+- O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
 
-- Agendar visitas
+2. Gerenciar leads: 
 
-- Gerar propostas automatizadas
+- O corretor visualiza e organiza os contatos de clientes interessados em imóveis. O sistema exibe uma lista de leads, permite adicionar observações e classificar os interessados por nível de interesse.
 
-- Acompanhar histórico de negociações
+3. Agendar visitas:
 
-### Cliente:
+- O corretor agenda uma visita para um cliente interessado em um imóvel. O sistema confirma a disponibilidade do horário, agenda a visita e envia notificações automáticas para o corretor e o cliente.
 
-- Buscar imóveis
+4. Automação de propostas:
 
-- Agendar visitas
+- O corretor cria uma proposta de compra ou locação e envia ao cliente. O sistema gera um documento digital, registra a proposta e permite ao cliente visualizar e aceitar/rejeitar a oferta.
 
-- Enviar proposta de compra/aluguel
+5. Integrar anúncios:
 
-- Receber notificações de novos imóveis
+- O corretor seleciona um imóvel e escolhe as plataformas onde deseja publicá-lo. O sistema conecta-se às plataformas de anúncios e publica automaticamente o imóvel, atualizando status e informações conforme necessário.
 
-### Administrador da imobiliária:
-
-- Gerenciar equipe de corretores
-
-- Analisar relatórios de vendas
-
-- Configurar integrações com plataformas externas
 
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa:
 
