@@ -31,15 +31,15 @@
 
 - Escalabilidade: Capacidade de crescimento conforme aumento do número de usuários.
 
-## Modelo de casos de uso:
+# Modelo de casos de uso:
 
-📌 Sistema de Gestão Imobiliária
+## 📌 Sistema de Gestão Imobiliária
 
-📂 Casos de Uso de Negócio por Ator
+### 📂 Casos de Uso de Negócio por Ator
 
-🏠 Corretores de Imóveis
+### 🏠 Corretores de Imóveis
 
-Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
+### Cadastrar imóvel – Inserir informações detalhadas sobre um imóvel, incluindo fotos, descrição e preço.
 
 Gerenciar leads – Acompanhar e organizar potenciais clientes interessados nos imóveis.
 
@@ -65,44 +65,104 @@ Solicitar visita – Agendar visitas diretamente pelo sistema.
 
 Enviar propostas – Formalizar propostas de compra ou locação.
 
-### Descrever os casos de uso de forma resumida:
-
-Corretor de Imóveis: 
-
-Cadastrar imóvel: 
-
-- O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
-
-2. Gerenciar leads: 
-
-- O corretor visualiza e organiza os contatos de clientes interessados em imóveis. O sistema exibe uma lista de leads, permite adicionar observações e classificar os interessados por nível de interesse.
-
-3. Agendar visitas:
-
-- O corretor agenda uma visita para um cliente interessado em um imóvel. O sistema confirma a disponibilidade do horário, agenda a visita e envia notificações automáticas para o corretor e o cliente.
-
-4. Automação de propostas:
-
-- O corretor cria uma proposta de compra ou locação e envia ao cliente. O sistema gera um documento digital, registra a proposta e permite ao cliente visualizar e aceitar/rejeitar a oferta.
-
-5. Integrar anúncios:
-
-- O corretor seleciona um imóvel e escolhe as plataformas onde deseja publicá-lo. O sistema conecta-se às plataformas de anúncios e publica automaticamente o imóvel, atualizando status e informações conforme necessário.
 
 
+🔍 Descrição dos Casos de Uso
+
+📌 Corretores de Imóveis
+
+1️⃣ Cadastrar imóvel
+
+O corretor preenche um formulário com informações detalhadas do imóvel e faz upload de fotos. O sistema valida os dados, salva o cadastro e disponibiliza o imóvel para consultas e publicação em plataformas de anúncio.
+
+2️⃣ Gerenciar leads
+
+O corretor visualiza e organiza os contatos de clientes interessados em imóveis. O sistema exibe uma lista de leads, permite adicionar observações e classificar os interessados por nível de interesse.
+
+3️⃣ Agendar visitas
+
+O corretor agenda uma visita para um cliente interessado em um imóvel. O sistema confirma a disponibilidade do horário, agenda a visita e envia notificações automáticas para o corretor e o cliente.
+
+4️⃣ Automação de propostas
+
+O corretor cria uma proposta de compra ou locação e envia ao cliente. O sistema gera um documento digital, registra a proposta e permite ao cliente visualizar e aceitar/rejeitar a oferta.
+
+5️⃣ Integrar anúncios
+
+O corretor seleciona um imóvel e escolhe as plataformas onde deseja publicá-lo. O sistema conecta-se às plataformas de anúncios e publica automaticamente o imóvel, atualizando status e informações conforme necessário.
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa:
 
-### Agendar Visita:
+📌 Clientes
 
-1. Nome do Caso de Uso:
-Agendar Visita
+1️⃣ Buscar imóveis
 
-2. Atores Envolvidos:
-- Cliente (Solicita a visita)
-- Corretor (Confirma ou sugere novo horário)
-- Sistema de Gestão Imobiliária (Gerencia o agendamento e envia notificações)
-3. Descrição:
-- O cliente seleciona um imóvel disponível e solicita uma visita informando sua disponibilidade. O corretor recebe a solicitação e pode confirmar ou sugerir um novo horário. O sistema notifica ambas as partes sobre o agendamento e registra o compromisso no calendário.
+O cliente pesquisa imóveis aplicando filtros como: localização, preço e tipo de imóvel. O sistema exibe uma lista de imóveis compatíveis com os critérios de busca e permite visualizar detalhes e fotos.
+
+2️⃣ Solicitar visita
+
+O cliente escolhe um imóvel e agenda uma visita pelo sistema. O sistema verifica a disponibilidade, agenda a visita e envia confirmações ao cliente e ao corretor.
+
+3️⃣ Enviar propostas
+
+O cliente faz uma oferta de compra ou locação para um imóvel desejado. O sistema registra a proposta e notifica o corretor responsável, permitindo negociações e alterações.
+
+📌 Administradores de Imobiliárias
+
+1️⃣ Gerenciar corretores
+
+O administrador adiciona, remove ou edita perfis de corretores dentro do sistema. O sistema atualiza as permissões de acesso e mantém um registro das alterações feitas.
+
+2️⃣ Monitorar desempenho
+
+O administrador acessa relatórios e estatísticas de conversão de leads e vendas. O sistema exibe gráficos e métricas sobre o desempenho dos corretores, imóveis mais visualizados e tempo médio de fechamento de negócios.
+
+3️⃣ Gerenciar imóveis
+
+O administrador edita informações, remove ou altera o status dos imóveis cadastrados. O sistema atualiza os dados do imóvel e reflete as alterações em todas as plataformas integradas.
+
+
+🚀 Caso de Uso Crítico
+
+📝 Nome: Cadastrar Imóvel
+
+Ator Principal: Corretor de Imóveis
+
+Descrição: O corretor registra um novo imóvel no sistema, preenchendo informações como localização, valor, descrição, fotos e condições de venda/aluguel.
+
+🔄 Fluxo Principal
+
+O corretor acessa o sistema e seleciona a opção Cadastrar Imóvel.
+
+O sistema exibe a tela de cadastro com campos obrigatórios e opcionais, além da opção de upload de imagens.
+
+O sistema apresenta um formulário para preenchimento das informações do imóvel.
+
+O corretor insere os dados obrigatórios (endereço, valor, tipo do imóvel, descrição).
+
+O sistema valida se os campos obrigatórios foram preenchidos corretamente. Se houver erros, exibe mensagens indicando os campos que precisam ser corrigidos.
+
+O corretor faz o upload das imagens do imóvel.
+
+O sistema verifica a compatibilidade dos arquivos (formato e tamanho), armazena as imagens e exibe miniaturas para visualização.
+
+O sistema realiza validações finais e salva o cadastro do imóvel.
+
+O imóvel fica disponível para consulta e publicação em plataformas integradas.
+
+🔄 Fluxos Alternativos
+
+Erro no preenchimento: Se o corretor deixar campos obrigatórios em branco, o sistema exibe mensagens de erro.
+
+Falha no upload de imagens: Se houver erro no envio das fotos, o sistema permite tentar novamente.
+
+✅ Pré-condições
+
+O corretor precisa estar autenticado no sistema.
+
+🎯 Pós-condições
+
+O imóvel estará disponível no sistema para gestão e divulgação.
+
 
 ## Diagrama de caso de uso UML
 
