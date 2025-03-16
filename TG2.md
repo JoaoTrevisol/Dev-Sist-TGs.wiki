@@ -71,7 +71,7 @@ Este repositório contém a modelagem de domínio para um Sistema de Gestão Imo
 - Usabilidade → A separação clara de responsabilidades entre entidades permite um design mais intuitivo para os usuários finais, facilitando a navegação e a interação com o sistema.
 
 
-= Segurança → A modelagem garante que informações sensíveis, como propostas e dados de clientes, estejam organizadas corretamente, possibilitando a implementação de camadas de segurança, como autenticação e controle de acesso.
+- Segurança → A modelagem garante que informações sensíveis, como propostas e dados de clientes, estejam organizadas corretamente, possibilitando a implementação de camadas de segurança, como autenticação e controle de acesso.
 
 
 - Escalabilidade → A estrutura modular do domínio facilita a adição de novas funcionalidades, como integração com mais plataformas de anúncio ou novos métodos de pagamento.
