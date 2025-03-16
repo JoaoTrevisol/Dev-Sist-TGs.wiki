@@ -34,16 +34,51 @@ Este repositório contém a modelagem de domínio para um Sistema de Gestão Imo
 
        - Enviar Propostas → Registra interações entre Cliente e Corretor para negociações.
 
+## 📌 Modelo Conceitual UML
 
-## 📌 Modificações e Melhorias
+### O modelo UML de classes inclui os seguintes relacionamentos:
 
-### Algumas otimizações foram aplicadas durante a modelagem:
+       - Um corretor pode cadastrar vários imóveis.
 
-      - Refinamento das categorias → Ajustes na estrutura das entidades.
+       - Um imóvel pode ter múltiplas visitas agendadas.
 
-      - Melhoria na responsabilidade das classes → Para alinhamento com os processos do sistema.
+       - Um cliente pode enviar várias propostas para diferentes imóveis.
 
-      - Ajuste nos relacionamentos entre Cliente, Lead e Corretor → Melhor representação do fluxo de vendas.
+       - Um administrador gerencia diversos corretores.
+
+       - Um imóvel pode estar associado a diversas plataformas de anúncio.
+
+
+## 📌 Descrição de Modificações e Justificativas
+
+### Durante o processo de modelagem, algumas modificações foram realizadas para melhorar a estrutura e garantir um melhor alinhamento com os requisitos do sistema:
+
+
+- Relacionamento entre Cliente, Lead e Corretor → Inicialmente, Leads eram tratados apenas como registros simples. No entanto, foi necessário adicionar um vínculo explícito entre Clientes e Leads para rastrear melhor as interações e o nível de interesse.
+
+
+- Reelaboração da entidade Proposta → No início, Propostas estavam diretamente associadas a um imóvel. Após a análise dos casos de uso, percebeu-se que deveriam ser ligadas a um Cliente e um Corretor, permitindo um histórico mais detalhado de negociações.
+
+
+- Aprimoramento do modelo de Agendamento → Originalmente, o agendamento de visitas não considerava sobreposição de horários. Foi adicionada uma validação para evitar conflitos e garantir uma experiência mais fluida para clientes e corretores.
+
+
+## 📌 Relacionamento com Critérios de Qualidade
+
+### A modelagem foi estruturada considerando os principais critérios de qualidade do sistema:
+
+
+- Usabilidade → A separação clara de responsabilidades entre entidades permite um design mais intuitivo para os usuários finais, facilitando a navegação e a interação com o sistema.
+
+
+= Segurança → A modelagem garante que informações sensíveis, como propostas e dados de clientes, estejam organizadas corretamente, possibilitando a implementação de camadas de segurança, como autenticação e controle de acesso.
+
+
+- Escalabilidade → A estrutura modular do domínio facilita a adição de novas funcionalidades, como integração com mais plataformas de anúncio ou novos métodos de pagamento.
+
+
+- Performance → O refinamento dos relacionamentos e processos ajuda a otimizar as consultas ao banco de dados, reduzindo o tempo de resposta do sistema.
+
 
 ## 🚀 Conclusão
 
