@@ -49,6 +49,9 @@ Este repositório contém a modelagem de domínio para um Sistema de Gestão Imo
        - Um imóvel pode estar associado a diversas plataformas de anúncio.
 
 
+![image](https://github.com/user-attachments/assets/d769f5e3-2519-4e13-8149-d79fb32fb2d0)
+
+
 ## 📌 Descrição de Modificações e Justificativas
 
 ### Durante o processo de modelagem, algumas modificações foram realizadas para melhorar a estrutura e garantir um melhor alinhamento com os requisitos do sistema:
@@ -78,6 +81,26 @@ Este repositório contém a modelagem de domínio para um Sistema de Gestão Imo
 
 
 - Performance → O refinamento dos relacionamentos e processos ajuda a otimizar as consultas ao banco de dados, reduzindo o tempo de resposta do sistema.
+
+
+
+## 📌Prototipação: 
+
+![image](https://github.com/user-attachments/assets/d2482a96-60ab-42b1-9ab6-ff9ca271eacf)
+
+![image](https://github.com/user-attachments/assets/06f2ba4d-c533-4d3c-9ae6-a44e294112b5)
+
+![image](https://github.com/user-attachments/assets/4da5e4a3-e76b-4cc6-8287-7e0e627ed343)
+
+![image](https://github.com/user-attachments/assets/cb5b8019-3575-4a75-9369-97a8c08ea59a)
+
+![image](https://github.com/user-attachments/assets/02d146eb-d254-400b-9f6e-e36ace55ef5a)
+
+![image](https://github.com/user-attachments/assets/982ec6b9-bae9-44d2-ade7-c26136bb3274)
+
+![image](https://github.com/user-attachments/assets/833c7b4d-3c97-4686-9e39-0c852bc3bcde)
+
+
 
 
 ## 🚀 Conclusão
