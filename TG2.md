@@ -49,7 +49,9 @@ Este repositório contém a modelagem de domínio para um Sistema de Gestão Imo
        - Um imóvel pode estar associado a diversas plataformas de anúncio.
 
 
-![image](https://github.com/user-attachments/assets/d769f5e3-2519-4e13-8149-d79fb32fb2d0)
+![diagrama_de_dominio](https://github.com/user-attachments/assets/200f892c-0b54-4d81-ac3d-e8e11a384892)
+
+
 
 
 ## 📌 Descrição de Modificações e Justificativas
@@ -83,22 +85,27 @@ Este repositório contém a modelagem de domínio para um Sistema de Gestão Imo
 - Performance → O refinamento dos relacionamentos e processos ajuda a otimizar as consultas ao banco de dados, reduzindo o tempo de resposta do sistema.
 
 
+## 📌Prototipação de telas:
 
-## 📌Prototipação: 
+### Nesta tela o corretor insere suas credenciais (login, senha) para acessar o sistema, garantindo a segurança e evitando possíveis vazamento de dados:
 
-![image](https://github.com/user-attachments/assets/d2482a96-60ab-42b1-9ab6-ff9ca271eacf)
+![image](https://github.com/user-attachments/assets/4e980a91-fca0-4578-8437-4df5ddd100f4)
 
-![image](https://github.com/user-attachments/assets/06f2ba4d-c533-4d3c-9ae6-a44e294112b5)
+### Após fazer o login, o usuário tem acesso as funções do sistema, garantindo uma boa navegação para o usuário e uma boa acessibilidade as ferramentas do sistema:
 
-![image](https://github.com/user-attachments/assets/4da5e4a3-e76b-4cc6-8287-7e0e627ed343)
+![image](https://github.com/user-attachments/assets/84542e7e-89a6-48a3-b27e-fe569004762d)
 
-![image](https://github.com/user-attachments/assets/cb5b8019-3575-4a75-9369-97a8c08ea59a)
+### A primeira função CADASTRAR IMÓVEL, tem como objetivo permitir que o corretor cadastre o imóvel desejado, inserindo dados como endereç
 
-![image](https://github.com/user-attachments/assets/02d146eb-d254-400b-9f6e-e36ace55ef5a)
+![image](https://github.com/user-attachments/assets/7b644f3c-fb12-42e3-8e22-321b18c1475e)
 
-![image](https://github.com/user-attachments/assets/982ec6b9-bae9-44d2-ade7-c26136bb3274)
+![image](https://github.com/user-attachments/assets/c5bee32c-aac1-4c5a-97c4-a211784851f1)
 
-![image](https://github.com/user-attachments/assets/833c7b4d-3c97-4686-9e39-0c852bc3bcde)
+![image](https://github.com/user-attachments/assets/a1e3d005-efe6-42b6-883f-28b01d06d266)
+
+![image](https://github.com/user-attachments/assets/a8be3c44-cbe7-4b29-80f3-d19feb0b0010)
+
+![image](https://github.com/user-attachments/assets/918caaf4-4396-432c-97eb-9637570719cc)
 
 
 
