@@ -69,6 +69,17 @@ Classe Aplicada: Todas
 - Com alta coesão, cada classe faz exatamente o que se espera dela, o que favorece clareza, manutenção e futuras expansões no sistema.
 
 
-Integrantes do grupo:
+
+### Integrantes do grupo:
+
+- Joao Trevisol Pisaneschi; 10277893
+
+- Fernando Lacava Olival Rodrigues; 10438026
+
+- Rafael Trindade Dal Maso; 10431850
+
+- Matheus Fernandes; 10435788
+
+- Henrique Totti Ulbricht Lapa; 10436584
 
 
