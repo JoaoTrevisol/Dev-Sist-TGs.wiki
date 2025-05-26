@@ -12,3 +12,15 @@
 - Facilidade de testes e manutenção: Alterações em um serviço não impactam diretamente os demais.
 
 ![image](https://github.com/user-attachments/assets/95c558c2-af27-471a-896f-26d48973b234)
+
+### Integrantes do grupo:
+
+- Joao Trevisol Pisaneschi; 10277893
+
+- Fernando Lacava Olival Rodrigues; 10438026
+
+- Rafael Trindade Dal Maso; 10431850
+
+- Matheus Fernandes; 10435788
+
+- Henrique Totti Ulbricht Lapa; 10436584
