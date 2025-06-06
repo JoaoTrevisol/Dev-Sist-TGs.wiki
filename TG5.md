@@ -6,16 +6,17 @@
 
 ## 📦 Visão de Alto Nível do Sistema
 
-Este projeto representa um sistema para gerenciamento de uma imobiliária, modelado por meio de um **Diagrama de Componentes**. Abaixo apresentamos o diagrama e a arquitetura geral do sistema, com a descrição dos principais componentes e suas relações.
+Este projeto representa um sistema para gerenciamento de uma imobiliária, modelado por meio de um **Diagrama de Componentes**. Abaixo apresentamos o diagrama e a arquitetura geral do sistema, com a descrição dos principais componentes e suas relações:
 
 
 ![image](https://github.com/user-attachments/assets/74a02cf9-70eb-4719-b9b7-fbf71ab42b2b)
 
-## 🧩 Arquitetura do Sistema
+---
+# 🧩 Arquitetura do Sistema
 
 O sistema é composto por diversos componentes, cada um com responsabilidade específica. A seguir, descrevemos cada um deles e o motivo de suas conexões:
 
----
+
 
 ### 🔐 Autenticação
 Responsável por validar o acesso de usuários ao sistema, garantindo segurança e controle de permissões.
