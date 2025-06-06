@@ -62,7 +62,7 @@ Pacotes:
 
 Aspecto	Aplicação no Sistema: 
 
-- Separação de Responsabilidades:	Cada camada tem um escopo claro (UI, controle, lógica, dados).
+- Separação de Responsabilidades: Cada camada tem um escopo claro (UI, controle, lógica, dados).
 
 - Baixo Acoplamento: Nenhuma camada depende diretamente de mais de uma inferior.
 
@@ -84,6 +84,11 @@ O diagrama segue o modelo de referência da arquitetura em camadas, utilizando d
 -> Os controladores usam as entidades da lógica de negócio.
 
 -> As entidades usam os DAOs para persistência.
+
+
+
+![image](https://github.com/user-attachments/assets/ff5bffe6-5d38-429d-96ac-f120321f0eb4)
+
 
 ## 🔄 Conexão com Artefatos Anteriores
 
