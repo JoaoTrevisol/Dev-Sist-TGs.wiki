@@ -98,7 +98,7 @@ Camada de persistência do sistema.
 Este modelo de componentes promove uma **separação clara de responsabilidades**, facilita a **manutenção** e favorece a **escalabilidade** do sistema. A centralização na **GerenciadorImobiliaria** garante um ponto único de controle, enquanto os componentes especializados permitem modularidade e reutilização.
 
 
-### Integrantes do grupo:
+### 👥 Integrantes do grupo:
 
 - Joao Trevisol Pisaneschi; 10277893
 
